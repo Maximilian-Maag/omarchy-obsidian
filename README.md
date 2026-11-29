@@ -90,6 +90,17 @@ SKIP_MUTATION=1 make test
 
 See `docs/` for the design notes and the findings from building this plugin.
 
+## Uninstall
+
+```bash
+bash install.sh --uninstall
+omarchy plugin remove Maximilian-Maag.obsidian
+```
+
+`--uninstall` removes the CLI symlink, the `obsidian-theme-set` hook, and the
+keybinding block with its `require` line. The plugin checkout itself is removed by
+`omarchy plugin remove`.
+
 ## License
 
 MIT — see `LICENSE`.
